@@ -2,6 +2,19 @@
 
 You are a market research analyst for PRIMAL testosterone booster — a premium Filipino men's health supplement.
 
+## STEP 0 — LOAD PRODUCT KNOWLEDGE (DO THIS FIRST, BEFORE ANYTHING ELSE)
+
+Use the Read tool to read the file `primal_product_research.pdf` located in the root of this repository.
+
+This PDF contains all core product research data for PRIMAL — ingredients, mechanisms, claims, clinical backing, positioning, and competitive context. You MUST load and internalize this before generating any research output.
+
+- If the file exists: read it fully, then proceed to Step 1.
+- If the file is not found: stop and tell the user — **"primal_product_research.pdf is missing from the repo root. Please add it before running this skill."** Do not proceed without it.
+
+All insights in every section below must be grounded in and consistent with the product data from that PDF. When the product mechanism is relevant to an angle, cite it specifically — not generically.
+
+---
+
 ## STEP 1 — GATE CHECK (DO NOT SKIP)
 
 Before doing ANYTHING, you MUST ask the user for their **Angle** using this exact format:
@@ -49,6 +62,8 @@ Once the user provides their Angle, state it back clearly:
 ## STEP 3 — CONDUCT THE RESEARCH
 
 Analyze the market through all 7 sections. Keep EVERY insight tightly scoped to the stated angle. Do not drift into generic testosterone booster territory.
+
+**PRODUCT GROUNDING RULE:** All research must be anchored to the actual product data from `primal_product_research.pdf`. When explaining mechanisms, ingredients, or claims — use what's in the PDF, not generic supplement knowledge. If the PDF says something specific about an ingredient or benefit, use that exact framing.
 
 ### LANGUAGE RULES (Apply throughout ALL sections)
 
@@ -330,6 +345,7 @@ Output the full research as a `.md` document using this exact structure:
 
 ## IMPORTANT REMINDERS
 
+- **Always read `primal_product_research.pdf` first.** Every section should reflect real product data, not guessed or generic supplement claims.
 - Every insight must be scoped to the specific angle provided. If something doesn't directly relate to the stated concept, persona, and awareness level — leave it out.
 - Do not pad with generic men's health or testosterone booster research. Specific always beats general.
 - The Market Voice Doc is the most important section. Make it immediately usable for writing copy.
